@@ -1,0 +1,244 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Text</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="./css/responsive.css" />
+  <link rel="stylesheet" href="./css/style.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" />
+</head>
+
+<body>
+  <!-- Navber Start -->
+
+  <header>
+    <nav class="navbar navbar-expand-lg">
+      <div class="container">
+        <a class="navbar-brand" href="#">Dola Akter</a>
+        <a class="navbar-toggler btn btn-primary" data-bs-toggle="offcanvas" href="#offcanvasExample" role="button"
+          aria-controls="offcanvasExample">
+          <span class="navbar-toggler-icon"></span>
+        </a>
+
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item ">
+              <a class="nav-link" aria-current="page" href="index.html">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="about.html">About Me</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="services.html">Services</a>
+            </li>
+            <li class="nav-item active">
+              <a class="nav-link" href="portfolio.html">Portfolio</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="contact.html">Contact</a>
+            </li>
+            <li class="mode_swith"><i class="fa-solid fa-moon"></i></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+  <!-- offcanvas -->
+  <div class="offcanvas offcanvas-start" tabindex="-1" id="offcanvasExample" aria-labelledby="offcanvasExampleLabel">
+    <div class="offcanvas-header">
+      <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+    </div>
+    <div class="offcanvas-body">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="#">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">About Me</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">Services</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">Contact</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+
+  <main>
+
+    <!-- Portfolio Section Start -->
+
+    <section id="portfolio" class="py-5">
+      <div class="container">
+        <h2 class="section-title">My Portfolio</h2>
+
+        <!-- Portfolio Grid -->
+        <div class="row g-4" id="portfolioGrid">
+          <!-- Project 1 -->
+          <div class="col-lg-4 col-md-6 portfolio-item" data-category="design">
+            <div class="card portfolio-card h-100 shadow-sm">
+              <img src="./assests/resturent.png" class="card-img-top portfolio-img" alt="Project 1" />
+              <div class="card-body">
+                <h5 class="card-title">
+                  Cheffest – Food Delivery E-commerce
+                </h5>
+                <p class="card-text text-muted">
+                  Full-featured online food ordering platform with
+                  mouth-watering design and smooth user experience.
+                </p>
+                <a href="https://dola-dola-akter.github.io/Food-Project-Tailwind-CSS/"
+                  class="btn btn-primary btn-sm me-2">View Full Design
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 2 -->
+          <div class="col-lg-4 col-md-6 portfolio-item" data-category="design">
+            <div class="card portfolio-card h-100 shadow-sm">
+              <img src="./assests/selon.png" alt="Project 2" />
+              <div class="card-body">
+                <h5 class="card-title">leStudio – Premium Hair Salon</h5>
+                <p class="card-text text-muted">
+                  Elegant and professional website for salon booking with
+                  modern design and easy appointment system.
+                </p>
+                <a href="https://dola-dola-akter.github.io/Barber--Tailwind-/" class="btn btn-primary btn-sm me-2">View
+                  Full Design
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 3 -->
+          <div class="col-lg-4 col-md-6 portfolio-item" data-category="design">
+            <div class="card portfolio-card h-100 shadow-sm">
+              <img src="./assests/travel.png" class="card-img-top portfolio-img" alt="Project 3" />
+              <div class="card-body">
+                <h5 class="card-title">Pack & Go – Travel & Tourism</h5>
+                <p class="card-text text-muted">
+                  Stunning travel website designed to inspire wanderlust and
+                  simplify vacation booking.
+                </p>
+                <a href="https://dola-dola-akter.github.io/Pack-go-Bootstrap/" class="btn btn-primary btn-sm me-2">View
+                  Full Design</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonial Start -->
+
+    <section id="testimonial" class="py-4">
+      <div class="container">
+        <div class="row testimonial">
+          <div class="col-lg-6">
+            <h2 class="section-title">What My Happy Client Say</h2>
+            <p>
+              Lorem ipsum dolor sit amet consectetur adipisicing elit.
+              Incidunt laudantium error expedita maxime officiis deleniti eum
+              pariatur laborum labore qui, deserunt accusamus at eos. Nostrum
+              magnam nesciunt ut amet sed!
+            </p>
+          </div>
+          <div class="col-lg-6">
+            <div class="card">
+              <div class="card-body">
+                <h5 class="card-title">Mark Adair</h5>
+                <div class="stars">
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <h6>5.0</h6>
+                </div>
+                <p class="card-text">
+                  Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                  Iure ducimus, quisquam necessitatibus vel praesentium harum
+                  labore tenetur itaque! Iste, assumenda!
+                </p>
+              </div>
+            </div>
+            <div class="card">
+              <div class="card-body">
+                <h5 class="card-title">Simon Konecki</h5>
+                <div class="stars">
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <h6>5.0</h6>
+                </div>
+                <p class="card-text">
+                  Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                  Iure ducimus, quisquam necessitatibus vel praesentium harum
+                  labore tenetur itaque! Iste, assumenda!
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer Section Start -->
+
+  <footer class="footer-section text-white pt-5 pb-4">
+    <div class="container">
+      <div class="row">
+        <!-- About -->
+        <div class="col-md-5 mb-4">
+          <a class="navbar-brand" href="#">Dola Akter</a>
+          <p class="text-light">
+            I provide high quality services with consistency and reliability.
+            Your satisfaction is MY top priority.
+          </p>
+        </div>
+
+        <!-- Links -->
+        <div class="col-md-3 mb-4">
+          <h6 class="fw-bold">Quick Links</h6>
+          <ul class="list-unstyled">
+            <li><a href="#" class="footer-link">Home</a></li>
+            <li><a href="#" class="footer-link">About</a></li>
+            <li><a href="#" class="footer-link">Services</a></li>
+            <li><a href="#" class="footer-link">Contact</a></li>
+          </ul>
+        </div>
+
+        <!-- Services -->
+        <div class="col-md-4 mb-4">
+          <h6 class="fw-bold">Services</h6>
+          <ul class="list-unstyled">
+            <li><a href="#" class="footer-link">Web Design</a></li>
+            <li><a href="#" class="footer-link">Development</a></li>
+            <li><a href="#" class="footer-link">Mobile Responsive</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Bottom -->
+      <div class="text-center mt-4 pt-3 border-top border-secondary">
+        <p class="mb-0">&copy; 2026 MyCompany. All Rights Reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./js/index.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>

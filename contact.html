@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Text</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="./css/responsive.css" />
+  <link rel="stylesheet" href="./css/style.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" />
+</head>
+
+<body>
+  <!-- Navber Start -->
+
+  <header class="contact-header">
+    <nav class="navbar navbar-expand-lg">
+      <div class="container">
+        <a class="navbar-brand" href="#">Dola Akter</a>
+        <a class="navbar-toggler btn btn-primary" data-bs-toggle="offcanvas" href="#offcanvasExample" role="button"
+          aria-controls="offcanvasExample">
+          <span class="navbar-toggler-icon"></span>
+        </a>
+
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item ">
+              <a class="nav-link " aria-current="page" href="index.html">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="about.html">About Me</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="services.html">Services</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="portfolio.html">Portfolio</a>
+            </li>
+            <li class="nav-item active">
+              <a class="nav-link" href="contact.html">Contact</a>
+            </li>
+            <li class="mode_swith"><i class="fa-solid fa-moon"></i></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+  <!-- offcanvas -->
+  <div class="offcanvas offcanvas-start" tabindex="-1" id="offcanvasExample" aria-labelledby="offcanvasExampleLabel">
+    <div class="offcanvas-header">
+      <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+    </div>
+    <div class="offcanvas-body">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="#">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">About Me</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">Services</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">Contact</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+
+  <main>
+    <!-- Contact Start -->
+
+    <section id="contact" class="sections">
+      <div class="container">
+        <h2 class="section-title">Contact Me</h2>
+        <div class="row g-4">
+          <div class="col-lg-4">
+            <div class="card">
+              <div class="card-body">
+                <i class="fa-solid fa-envelope"></i>
+                <h5 class="card-title">Email</h5>
+                <p class="card-text">dolaakter@example.com</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-4">
+            <div class="card">
+              <div class="card-body">
+                <i class="fa-solid fa-location-dot"></i>
+                <h5 class="card-title">Location</h5>
+                <p class="card-text">
+                  51/2-B, South Pirerbag,Mirpur, Dhaka, Bangladesh
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-4">
+            <div class="card">
+              <div class="card-body">
+                <i class="fa-solid fa-phone"></i>
+                <h5 class="card-title">Phone</h5>
+                <p class="card-text">+880 1712-97****</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Button trigger modal -->
+        <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#staticBackdrop">
+          Send Message
+        </button>
+        <!-- alert message -->
+        <div id="liveAlertPlaceholder"></div>
+      </div>
+    </section>
+
+    <!-- Modal -->
+    <div class="modal fade" id="staticBackdrop" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1"
+      aria-labelled-by="staticBackdropLabel" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable">
+        <div class="modal-content">
+          <div class="modal-header">
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+          </div>
+          <div class="modal-body">
+            <form action="">
+              <div>
+                <label for="inputEmail4" class="form-label">Name</label>
+                <input type="text" placeholder="Enter your name" class="form-control" id="name" />
+              </div>
+              <div>
+                <label for="inputEmail4" class="form-label">Email</label>
+                <input type="email" placeholder="Enter your email" class="form-control" id="inputEmail4" />
+              </div>
+              <div class="mt-4 mb-3">
+                <textarea class="form-control" aria-label="With textarea" placeholder="Comments"></textarea>
+              </div>
+            </form>
+            <button id="liveAlertBtn" type="button" class="btn send">
+              Send
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Footer Section Start -->
+
+  <footer class="footer-section text-white pt-5 pb-4">
+    <div class="container">
+      <div class="row">
+        <!-- About -->
+        <div class="col-md-5 mb-4">
+          <a class="navbar-brand" href="#">Dola Akter</a>
+          <p class="text-light">
+            I provide high quality services with consistency and reliability.
+            Your satisfaction is MY top priority.
+          </p>
+        </div>
+
+        <!-- Links -->
+        <div class="col-md-3 mb-4">
+          <h6 class="fw-bold">Quick Links</h6>
+          <ul class="list-unstyled">
+            <li><a href="#" class="footer-link">Home</a></li>
+            <li><a href="#" class="footer-link">About</a></li>
+            <li><a href="#" class="footer-link">Services</a></li>
+            <li><a href="#" class="footer-link">Contact</a></li>
+          </ul>
+        </div>
+
+        <!-- Services -->
+        <div class="col-md-4 mb-4">
+          <h6 class="fw-bold">Services</h6>
+          <ul class="list-unstyled">
+            <li><a href="#" class="footer-link">Web Design</a></li>
+            <li><a href="#" class="footer-link">Development</a></li>
+            <li><a href="#" class="footer-link">Mobile Responsive</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Bottom -->
+      <div class="text-center mt-4 pt-3 border-top border-secondary">
+        <p class="mb-0">&copy; 2026 MyCompany. All Rights Reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./js/index.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>

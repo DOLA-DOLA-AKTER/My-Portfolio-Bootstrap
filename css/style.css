@@ -1,0 +1,591 @@
+@import url("https://fonts.googleapis.com/css2?family=Cardo:ital,wght@0,400;0,700;1,400&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Italiana&family=Italianno&family=Jost:ital,wght@0,100..900;1,100..900&family=Lobster&family=Mulish:ital,wght@0,200..1000;1,200..1000&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+
+/* All Css Start */
+
+:root {
+  --primary-color: orange;
+  --primar-color: orange;
+  --red-color: red;
+  --reds-color: black;
+  --green-color: green;
+  --black-color: black;
+  --white-color: white;
+  --whit-color: white;
+  --text-color: #616161;
+  --lightblue-color: rgb(242, 242, 248);
+  --gradient-color: linear-gradient(60deg, orange, #f3d544);
+}
+.dark{
+  --primary-color: orange;
+  --primar-color: red;
+  --red-color: red;
+  --reds-color: red;
+  --green-color: green;
+  --black-color: white;
+  --white-color: black;
+  --whit-color: rgb(39, 39, 39);
+  --text-color: #fff;
+  --lightblue-color: rgb(77, 76, 76);
+  --gradient-color: linear-gradient(60deg, orange, #f3d544);
+}
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  box-sizing: border-box;
+  background: var(--white-color);
+  color: var(--black-color);
+  font-family: "Poppins", sans-serif;
+}
+
+ul,
+ol,
+li {
+  list-style: none;
+  padding-left: 0;
+}
+
+a {
+  text-decoration: none;
+}
+
+.container {
+  margin: auto;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+.sections {
+  padding: 100px 0;
+  background-color: var(--whit-color);
+}
+
+p {
+  font-size: 16px;
+  color: var(--text-color);
+  line-height: 30px;
+  font-weight: 400;
+}
+
+.section-title {
+  font-size: 40px;
+  color: var(--black-color);
+  line-height: 1.5;
+  font-weight: 700;
+  margin-bottom: 40px;
+  text-align: center;
+}
+
+
+/* Navber Start */
+
+li.mode_swith {
+    color: orange;
+}
+i.fa-solid.fa-sun {
+    color: orange;
+    font-size: 22px;
+}
+.navbar-nav{
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+.active{
+  border-bottom: 2px solid var(--primary-color);
+}
+.navbar {
+  padding: 15px 0;
+}
+
+header {
+  backdrop-filter: blur(2px);
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 999;
+  border-bottom: 1px solid var(--text-color);
+}
+
+.navbar-brand {
+  font-size: 35px !important;
+  font-weight: 600;
+  color: var(--primary-color) !important;
+  font-family: "Italianno", cursive;
+}
+
+a.nav-link {
+  text-align: center;
+  color: var(--red-color) !important;
+}
+
+a.nav-link:focus,
+a.nav-link:hover,
+a.nav-link:active {
+  color: var(--primary-color) !important;
+}
+
+a.navbar-toggler.btn.btn-primary {
+  background: white;
+  border: none;
+  outline: none;
+}
+
+a.navbar-toggler.btn.btn-primary:hover,
+a.navbar-toggler.btn.btn-primary:active,
+a.navbar-toggler.btn.btn-primary:focus {
+  border: none;
+  box-shadow: none;
+  outline: none;
+}
+
+button.btn-close:hover,
+button.btn-close:focus,
+button.btn-close:active {
+  border: none;
+  box-shadow: none;
+  outline: none;
+}
+
+/* banner Start */
+
+#banner .banner_info {
+  padding: 150px 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+#banner .banner_info h2 {
+  font-size: 40px;
+  text-shadow: 0 0 5px #fff,
+    0 0 10px #fff,
+    0 0 20px #fff;
+}
+
+#banner .banner_info h1 {
+  font-size: 60px;
+  padding: 20px;
+  text-shadow: 0 0 10px #fff,
+    0 0 20px #fff
+}
+
+#banner .banner_info p {
+  font-size: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  text-shadow: 0 0 8px #fff,
+    0 0 15px #fff;
+}
+
+#banner .banner_info p span {
+  width: 9px;
+  height: 9px;
+  background-color: white;
+  border-radius: 50%;
+  margin: 0 10px;
+}
+
+#banner .carousel-item {
+  height: 600px;
+}
+
+#banner .carousel-item::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background-color: black;
+}
+
+.banner-info {
+  padding: 150px 0;
+}
+
+.banner-info p {
+  color: var(--white-color);
+}
+
+/* About Me Start */
+
+#aboutme{
+  background-color: var(--white-color);
+}
+.about-img img {
+  width: 400px;
+  height: 400px;
+  border: 3px solid var(--primary-color);
+}
+
+.aboutme {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0;
+}
+
+.aboutme span {
+  color: var(--red-color);
+}
+
+.aboutme h3{
+  color: var(--black-color);
+}
+
+.card-body {
+  text-align: center;
+}
+
+.card-title {
+  font-size: 30px !important;
+  font-weight: 600;
+  color: var(--text-color);
+}
+
+.card-body i {
+  color: var(--primary-color) !important;
+  font-size: 50px;
+  padding: 10px 0 20px 0;
+}
+
+.card {
+  padding: 10px;
+  transition: all 0.3s ease;
+  cursor: pointer;
+  border: none !important;
+  box-shadow: 0 2px 5px gray;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 2px 10px gray;
+}
+
+/* mission & vission Start */
+
+#mission-vission{
+  background-color: var(--white-color);
+}
+#mission-vission .card{
+  background-color: var(--whit-color);
+}
+#mission-vission .card h5{
+  color: var(--black-color);
+}
+
+/* Education Start */
+
+#education{
+  background-color: var(--white-color);
+}
+#education .card-body {
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  text-align: left;
+}
+
+#education .card {
+  background: var(--gradient-color);
+  color: var(--white-color);
+}
+
+#education .card p {
+  color: var(--white-color);
+}
+
+#education .card h5 {
+  padding-bottom: 40px;
+}
+
+/* My Skills Start */
+
+#Skills{
+  background-color: var(--white-color);
+}
+.skill-item {
+  display: flex;
+  flex-direction: column;
+}
+
+.skill-info {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 0 5px 0;
+  color: var(--black-color);
+}
+
+.skill-info h4 {
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.progress-bar {
+  background: linear-gradient(90deg, #ff8c00, #aeff00, #f3d544) !important;
+}
+
+/* Services Start */
+
+#services{
+  background-color: var(--white-color);
+}
+#services .card {
+  border: 2px solid var(--primary-color) !important;
+  box-shadow: 0 2px 5px rgb(216, 215, 215);
+}
+#services .card{
+  border: 2px solid var(--primar-color) !important;
+  background-color: var(--whit-color);
+}
+#services .card h5{
+  color: var(--black-color);
+}
+.card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 2px 10px gray;
+}
+
+/* Portfolio CSS Start */
+
+#portfolio{
+  background: var(--white-color);
+}
+.portfolio-card {
+  transition: all 0.3s ease;
+  border: none;
+  border-radius: 15px;
+  overflow: hidden;
+  background-color: var(--whit-color) !important;
+  color: var(--black-color);
+}
+.portfolio-card h5{
+  color: var(--black-color);
+}
+.portfolio-card p{
+  color: var(--text-color) !important;
+}
+
+.portfolio-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 20px 30px rgba(0, 0, 0, 0.15) !important;
+}
+
+.portfolio-img {
+  height: 220px;
+  object-fit: cover;
+}
+
+.filter-btn {
+  margin: 5px;
+}
+
+#portfolio .card-body {
+  border: none;
+}
+
+#portfolio .card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1) !important;
+  background: none !important;
+}
+
+#portfolio .card:hover>.card-body {
+  color: black;
+}
+
+a.btn.btn-primary.btn-sm.me-2 {
+  background: transparent;
+  border: 1px solid orange;
+  color: orange;
+  padding: 11px 22px;
+  transition: 0.3s linear;
+}
+
+.card:hover a.btn.btn-primary.btn-sm.me-2 {
+  background: linear-gradient(35deg, #f3d544, orange, #f3d544) !important;
+  border: 1px solid transparent;
+  color: white;
+}
+
+#portfolio .card-body {
+  display: flex;
+  align-items: start;
+  flex-direction: column;
+  text-align: left;
+}
+
+/* Testimonial Start */
+
+#testimonial{
+  background-color: var(--white-color);
+}
+.testimonial {
+  background-color: var(--lightblue-color);
+  padding: 20px 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 10px;
+}
+
+#testimonial .section-title {
+  text-align: left;
+}
+
+#testimonial .card-body {
+  text-align: left;
+}
+
+.card-title {
+  font-size: 30px !important;
+  font-weight: 600;
+}
+
+#testimonial .card {
+  margin-bottom: 30px;
+  box-shadow: none;
+  background-color: var(--whit-color);
+}
+
+#testimonial .card:hover {
+  transform: none;
+}
+
+#testimonial .card-title{
+  color: var(--reds-color) !important;
+}
+#testimonial .card-text{
+  color: var(--text-color) !important;
+}
+
+.stars {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+.stars h6{
+  color: var(--black-color);
+}
+
+.stars i {
+  font-size: 20px;
+}
+
+/* Contact Start  */
+
+.contact-header{
+  background-color: var(--white-color);
+}
+
+#contact {
+  background-color: var(--primary-color);
+}
+
+#contact h2 {
+  color: white;
+}
+
+#contact .card {
+  background-color: var(--whit-color);
+}
+#contact .card h5{
+  color: var(--black-color);
+}
+
+button.btn.btn-primary {
+  background-color: #f3d544 !important;
+  border: none;
+  padding: 12px 22px;
+  font-weight: 600;
+  font-size: 18px;
+  display: block;
+  margin: auto;
+  margin-top: 20px;
+}
+
+.modal-content {
+  background-color: var(--primary-color) !important;
+}
+
+label {
+  color: white;
+  font-weight: 600;
+}
+
+textarea {
+  height: 100px;
+}
+
+.send {
+  background-color: #f3d544 !important;
+  color: white !important;
+  width: 100%;
+  padding: 10px !important;
+}
+
+.modal-header {
+  border-bottom: none !important;
+}
+
+.form-control {
+  padding: 11px !important;
+}
+
+.alert.alert-success.alert-dismissible {
+  margin: 20px 0;
+}
+
+/* Footer CSS Start */
+
+.footer-section {
+  background: #111;
+}
+
+footer .navbar-brand {
+  text-shadow: none;
+}
+
+.text-light {
+  width: 340px;
+}
+
+footer h6 {
+  color: orange;
+}
+
+.footer-link {
+  color: #bbb;
+  text-decoration: none;
+  display: block;
+  margin-bottom: 6px;
+  transition: 0.3s;
+}
+
+.footer-link:hover {
+  color: orange;
+  padding-left: 5px;
+}
+
+.social-icon {
+  color: #bbb;
+  margin-right: 10px;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+.social-icon:hover {
+  color: #fff;
+}
